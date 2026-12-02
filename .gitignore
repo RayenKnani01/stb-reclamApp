@@ -1,0 +1,58 @@
+# Secrets / env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+
+# Local tooling
+.claude/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+
+# Node / NestJS
+node_modules/
+dist/
+backend/uploads/
+coverage/
+
+# Next.js (admin-web)
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Python AI service
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Flutter (mobile-frontend)
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/android/local.properties
+**/android/.gradle/
+**/android/app/debug/
+**/android/app/release/
+**/ios/Pods/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/
+**/linux/flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+**/windows/flutter/ephemeral/
